@@ -1,0 +1,12 @@
+=== Campus Energy Use Summary ===
+Total campus consumption: 1597571.45 kWh
+Highest-consuming building: Industrial (467789.10 kWh)
+Peak load time: 2025-05-01 20:00:00 in Industrial with 499.92 kWh
+Number of days covered: 335
+Number of weeks covered: 49
+
+Building-wise statistics:
+- Commercial: total=400499.41 kWh, mean=278.12, min=50.52, max=499.85
+- Educational: total=398246.94 kWh, mean=276.56, min=50.05, max=499.51
+- Industrial: total=467789.10 kWh, mean=270.71, min=50.08, max=499.92
+- Residential: total=331036.00 kWh, mean=287.36, min=50.45, max=499.52
